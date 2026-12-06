@@ -1,1 +1,208 @@
-PLACEHOLDER_WILL_BE_REPLACED
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Movementizer - Earth radar</title>
+  <meta name="description" content="The Earth radar for movements. One window each. Real video. Then memory." />
+  <meta name="theme-color" content="#0a0e16" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  <meta name="apple-mobile-web-app-title" content="Movementizer" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/icons/icon-192.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="front.css" />
+</head>
+<body>
+  <a class="skip" href="#radar">Skip to movements</a>
+  <header class="mast">
+    <div class="row">
+      <p class="mark">Movementizer</p>
+      <div class="mast-tools">
+        <p class="status"><span class="dot" aria-hidden="true"></span> Radar live · checked every 4 hours</p>
+      </div>
+    </div>
+    <h1>Earth radar</h1>
+    <p class="law">The biggest movement radar on the planet: register every movement in its own window. Scale as last seen. We do not award victory. Only real video.</p>
+    <p class="howto">Tap a movement to open its window.</p>
+  </header>
+
+  <section class="radar" id="radar">
+    <div class="band-head">
+      <h2>Biggest pulses</h2>
+      <p>Ranked by last known scale. The square may be empty today. The ping stays. Bot checks the house and the street every 4 hours.</p>
+    </div>
+    <div class="scope">
+      <div class="dish" aria-hidden="true">
+        <span class="blip b1"></span>
+        <span class="blip b2"></span>
+        <span class="blip b3"></span>
+        <span class="blip b4"></span>
+      </div>
+      <ol class="pings">
+        <li><button type="button" class="card" data-slug="nokings" data-place="United States" data-claim="Last mass day 8 million. Alive between mass days."><span class="n">1</span><strong>No Kings</strong><span class="scale">~8 million peak</span></button></li>
+        <li><button type="button" class="card" data-slug="savesoil" data-place="Earth" data-claim="Living soil for the children."><span class="n">2</span><strong>Save Soil</strong><span class="scale">Earth</span></button></li>
+        <li><button type="button" class="card" data-slug="india-farmers" data-place="Delhi borders" data-claim="Three farm laws repealed."><span class="n">3</span><strong>India farmers</strong><span class="scale">Fulfilled · hundreds of thousands</span></button></li>
+        <li><button type="button" class="card" data-slug="france-schools" data-place="France · Paris / Marseille / Lyon / Nantes" data-claim="Schools, wages, cost of living. Last street Tue 1 Dec public-sector strike (4th unified stoppage, with high-school and university students): Interior 48,000 nationwide (Paris 6,000), turnout down sharply (Reuters, CNews); 1.2%-1.85% of public agents on strike at midday (AEF). Prior Sat 28 Nov Acte VII: Interior 44,500 (Paris 12,500) / CGT ~100,000. Prior Sat 21 Nov Acte VI: Interior 82,500 (Paris 21,500) / organisers 150,000. Prior Tue 17 Nov: Interior 146,000 / CGT 500,000+. Not a camp."><span class="n">4</span><strong>France school movement</strong><span class="scale">48k on 1 Dec (Interior)</span></button></li>
+        <li><button type="button" class="card" data-slug="italy-carovita" data-place="Italy · Milan / Rome / Naples / Turin" data-claim="Cost of living, wages, school funding, no rearmament. Fri 30 Oct general strike (USB union) with students: 255,870 across 50+ cities by the Interior Ministry's public-security count (La Stampa, AGI), with Rome and Bologna over 50,000 each (dpa); Milan about 30,000 on the closed Tangenziale Est (ANSA), 35,000 (Corriere). USB claims 1 to 1.5 million. Follows weeks of school occupations. Not a camp. Next street not fixed."><span class="n">5</span><strong>Italy cost-of-living strike</strong><span class="scale">200k+ on 30 Oct</span></button></li>
+        <li><button type="button" class="card" data-slug="maricarmen" data-place="Madrid" data-claim="Housing. No more evictions. Last street Wed 11 Nov general strike (CCOO, UGT, Sindicato de Inquilinas; 'Todas somos Maricarmen'): Madrid march Atocha to Plaza de España in heavy rain, 120,000 (Government Delegation), 60,000 (Policía Nacional), 400,000-600,000 (Sindicato de Inquilinas) (EFE, Europa Press, elEconomista); police split the march near Plaza de España, ended without speeches. Barcelona 55,000 (Guardia Urbana). First general strike since 2012. Prior 3 Nov ~03:00: police evict and dismantle the Sol camp (~300-334 people, 2 detained for resistance; El País, Gacetín, EPE); cleaning removes tents/lonas. Prior: 31 Oct majority commissions announce progressive dissolution / mudanza to barrios for 11 Nov general strike; some remained (homeless). Last detailed camp: hundreds of tents (fewer). March 8 Oct: 20,000. Movement continues in barrios. Window stays."><span class="n">6</span><strong>Ni una Maricarmen más</strong><span class="scale">120k on 11 Nov (Delegación)</span></button></li>
+        <li><button type="button" class="card" data-slug="flamingo" data-place="Albania / Tirana" data-claim="Land, coast, flamingos, corruption."><span class="n">7</span><strong>Flamingo Revolution</strong><span class="scale">100k - 200k peak</span></button></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band live" id="live">
+    <div class="band-head">
+      <h2>Live</h2>
+      <p>In the street now. About 1,000 or more, verified by a named counter, or a verified camp from a mass day.</p>
+    </div>
+    <div class="grid">
+      <button type="button" class="card" data-slug="madrid-education" data-place="Madrid · Atocha / Puerta del Sol" data-claim="Public schools. Smaller classes, fewer teaching hours, better pay, more staff. Indefinite teachers' strike from 14 Oct, now in week 8. Last street Tue 1 Dec, Puente de Vallecas to the Asamblea de Madrid: 2,000 (Government Delegation, via Europa Press and El País) / more than 7,000 (unions) (RTVE reports the organisers' 7,000; its reporter on air says more than 1,000 teachers). Prior Fri 27 Nov (week 7): 10,000 (Government Delegation) / 8,000 (Policía Nacional) / 70,000 (organisers) (RTVE). Prior Thu 5 Nov: 15,000 (Government Delegation) / 64,000 (organisers) (russpain). Previous mass Thu 22 Oct: 20,000 (Government Delegation, EFE). Strike continues, no end date; 3 Dec union elections were won by the striking unions and the education chief now says she will negotiate, but still refuses to sit with the strike committee. Not a camp.">
+        <span class="chip live">Live</span>
+        <strong>Madrid public-education strike</strong>
+        <span class="place">Madrid · Atocha / Puerta del Sol</span>
+        <span class="claim">Indefinite teachers' strike from 14 Oct, week 8. Tue 1 Dec march to the Asamblea: 2,000 (Government Delegation); more than 7,000 (unions, a claim). Fri 27 Nov: 10,000 (Government Delegation). Strike continues. Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="flamingo" data-place="Albania / Tirana" data-claim="Land, coast, flamingos, corruption. Protests since late May; student-led street protests since mid-October demanding PM Edi Rama's resignation. Last counted street Sat 28 Nov, Independence Day, Skanderbeg Square: thousands (Reuters/AP via DW); clashes, 35 injured (Health Ministry). Sat 5 Dec: 189th citizens’ protest, march through Tirana, ended in Skanderbeg Square (Albeu); no count published. Prior Fri 4 Dec day 188 (CNA). No police or organiser figure for either day. Summer peak: 100,000 to 200,000 (international media). Not a camp.">
+        <span class="chip live">Live</span>
+        <strong>Flamingo Revolution</strong>
+        <span class="place">Albania / Tirana</span>
+        <span class="claim">Rama-resignation protests in Tirana, day 189 on Sat 5 Dec (Albeu; no count). Sat 28 Nov, Independence Day: thousands (Reuters/AP). No police or organiser figure. Summer peak 100k-200k. Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="georgia" data-place="Tbilisi" data-claim="Prisoners, laws, European course. 738 days as of Dec 5 (Caucasian Knot). Sat 28 Nov, 2-year mark: three marches to Freedom Square, tens of thousands (AFP). Not a camp.">
+        <span class="chip live">Live</span>
+        <strong>Georgia pro-Europe</strong>
+        <span class="place">Tbilisi</span>
+        <span class="claim">Prisoners, laws, European course. 738 days as of Dec 5 (Caucasian Knot). Sat 28 Nov, 2-year mark: three marches to Freedom Square, tens of thousands (AFP). Not a camp.</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="band still" id="still">
+    <div class="band-head">
+      <h2>Still on</h2>
+      <p>Started. Not finished. The square may be empty today.</p>
+    </div>
+    <div class="grid">
+      <button type="button" class="card" data-slug="delhi-citu" data-place="Delhi · Ramlila Maidan / R.S. Flyover" data-claim="Repeal of the four labour codes, ₹42,000 minimum wage, restoration of MGNREGA, recognition of scheme workers. Started Tue 1 Dec 2026; planned 1–3 Dec. Last street Tue 1 Dec, CITU 'Sansad Chalo' (March to Parliament), Ramlila Maidan to R.S. Flyover: around one lakh (The Hindu); thousands assembled at Ramlila Maidan (PTI). Sources disagree. CITU estimated around 1 lakh could assemble over 1–3 Dec (PTI). After a sit-in at the flyover, protesters returned to Ramlila Maidan (The Hindu). No police count published. Wed 2 Dec: CITU called off the three-day agitation on day 2 after Union ministers assured structured talks with trade unions before the Budget Session; no written agreement; CITU says withdrawal is not an end to the struggle (ETV Bharat). Demands not met. Off the street.">
+        <span class="chip still">Still on</span>
+        <strong>India - CITU "Sansad Chalo" (March to Parliament)</strong>
+        <span class="place">Delhi · Ramlila Maidan / R.S. Flyover</span>
+        <span class="claim">Repeal of the four labour codes, ₹42,000 minimum wage. Tue 1 Dec march, Ramlila Maidan to R.S. Flyover: around one lakh (The Hindu); thousands assembled (PTI). Sources disagree. Wed 2 Dec: agitation called off after ministers promised talks; demands not met (ETV Bharat).</span>
+      </button>
+      <button type="button" class="card" data-slug="maricarmen" data-place="Madrid" data-claim="Housing. No more evictions. Last street Wed 11 Nov general strike (CCOO, UGT, Sindicato de Inquilinas; 'Todas somos Maricarmen'): Madrid march Atocha to Plaza de España in heavy rain, 120,000 (Government Delegation), 60,000 (Policía Nacional), 400,000-600,000 (Sindicato de Inquilinas) (EFE, Europa Press, elEconomista); police split the march near Plaza de España, ended without speeches. Barcelona 55,000 (Guardia Urbana). First general strike since 2012. Prior 3 Nov ~03:00: police evict and dismantle the Sol camp (~300-334 people, 2 detained for resistance; El País, Gacetín, EPE); cleaning removes tents/lonas. Prior: 31 Oct majority commissions announce progressive dissolution / mudanza to barrios for 11 Nov general strike; some remained (homeless). Last detailed camp: hundreds of tents (fewer). March 8 Oct: 20,000. Movement continues in barrios. Window stays.">
+        <span class="chip still">Still on</span>
+        <strong>Ni una Maricarmen más</strong>
+        <span class="place">Madrid · Puerta del Sol</span>
+        <span class="claim">Housing. No more evictions. Last street Wed 11 Nov general strike (CCOO, UGT, Sindicato de Inquilinas; 'Todas somos Maricarmen'): Madrid march Atocha to Plaza de España in heavy rain, 120,000 (Government Delegation), 60,000 (Policía Nacional), 400,000-600,000 (Sindicato de Inquilinas) (EFE, Europa Press, elEconomista); police split the march near Plaza de España, ended without speeches. Barcelona 55,000 (Guardia Urbana). First general strike since 2012. Prior 3 Nov ~03:00: police evict and dismantle the Sol camp (~300-334 people, 2 detained for resistance; El País, Gacetín, EPE); cleaning removes tents/lonas. Prior: 31 Oct majority commissions announce progressive dissolution / mudanza to barrios for 11 Nov general strike; some remained (homeless). Last detailed camp: hundreds of tents (fewer). March 8 Oct: 20,000. Movement continues in barrios. Window stays.</span>
+      </button>
+      <button type="button" class="card" data-slug="italy-carovita" data-place="Italy · Milan / Rome / Naples / Turin" data-claim="Cost of living, wages, school funding, no rearmament. Fri 30 Oct general strike (USB union) with students: 255,870 across 50+ cities by the Interior Ministry's public-security count (La Stampa, AGI), with Rome and Bologna over 50,000 each (dpa); Milan about 30,000 on the closed Tangenziale Est (ANSA), 35,000 (Corriere). USB claims 1 to 1.5 million. Follows weeks of school occupations. Not a camp. Next street not fixed.">
+        <span class="chip still">Still on</span>
+        <strong>Italy cost-of-living strike</strong>
+        <span class="place">Italy · Milan / Rome / Naples / Turin</span>
+        <span class="claim">Cost of living, wages, school funding, no rearmament. Fri 30 Oct general strike (USB union) with students: 255,870 across 50+ cities by the Interior Ministry's public-security count (La Stampa, AGI), with Rome and Bologna over 50,000 each (dpa); Milan about 30,000 on the closed Tangenziale Est (ANSA), 35,000 (Corriere). USB claims 1 to 1.5 million. Follows weeks of school occupations. Not a camp. Next street not fixed.</span>
+      </button>
+      <button type="button" class="card" data-slug="france-schools" data-place="France · Paris / Marseille / Lyon / Nantes" data-claim="Schools, wages, cost of living. Last street Tue 1 Dec public-sector strike (4th unified stoppage, with high-school and university students): Interior 48,000 nationwide (Paris 6,000), turnout down sharply (Reuters, CNews); 1.2%-1.85% of public agents on strike at midday (AEF). Prior Sat 28 Nov Acte VII: Interior 44,500 (Paris 12,500) / CGT ~100,000. Prior Sat 21 Nov Acte VI: Interior 82,500 (Paris 21,500) / organisers 150,000. Prior Tue 17 Nov: Interior 146,000 / CGT 500,000+. Not a camp.">
+        <span class="chip still">Still on</span>
+        <strong>France school movement</strong>
+        <span class="place">France · Paris / Marseille / Lyon / Nantes</span>
+        <span class="claim">Last street Tue 1 Dec public-sector strike: 48k Interior (Paris 6k), turnout down. Prior Sat 28 Nov Acte VII 44.5k Interior / ~100k CGT. Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="nokings" data-place="United States" data-claim="Last mass day 8 million. Next mass day ahead.">
+        <span class="chip still">Still on</span>
+        <strong>No Kings</strong>
+        <span class="place">United States</span>
+        <span class="claim">Last mass day 8 million. Alive between mass days.</span>
+      </button>
+      <button type="button" class="card" data-slug="savesoil" data-place="Earth" data-claim="Living soil for the children.">
+        <span class="chip still">Still on</span>
+        <strong>Save Soil</strong>
+        <span class="place">Earth</span>
+        <span class="claim">Living soil for the children.</span>
+      </button>
+      <button type="button" class="card" data-slug="venezuela-machado" data-place="Caracas / Valencia / Maracay / San Cristóbal / Maracaibo" data-claim="Return of María Corina Machado. Free elections. Last street Thu 22 Oct: first nationwide opposition protest in nearly two years, thousands in several cities (Reuters). Sep 27: hundreds in four cities.">
+        <span class="chip still">Still on</span>
+        <strong>Venezuela - Machado return</strong>
+        <span class="place">Caracas / Valencia / Maracay / San Cristóbal / Maracaibo</span>
+        <span class="claim">Return and free elections. Last street Thu 22 Oct: first nationwide protest in nearly two years, thousands (Reuters). Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="netherlands-redline" data-place="Amsterdam · Museumplein" data-claim="Dutch government: stop arms sales, tighten trade with Israel over Gaza. Last street Sun 8 Nov, 4th Red Line march, Museumplein: at least 200,000 by organisers incl. Amnesty NL (NL Times, Al Jazeera); tens of thousands (AP). No police count published. Oct 2025 edition ~250,000 (organisers). Not a camp. Next street not fixed.">
+        <span class="chip still">Still on</span>
+        <strong>Netherlands - Red Line</strong>
+        <span class="place">Amsterdam · Museumplein</span>
+        <span class="claim">Stop arms sales, tighten trade with Israel. Sun 8 Nov: at least 200,000 by organisers (NL Times); tens of thousands (AP). Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="czech-media" data-place="Prague · Letná Plain" data-claim="Public media: withdraw the bill that scraps licence fees for Czech Television and Czech Radio; dialogue, no more '4:36' style. Last street Sun 15 Nov, 'Letná proti 4:36' (Million Moments for Democracy), Letná Plain: 350,000-450,000 by organisers, about 400,000 per Mikuláš Minář; police published no count but released drone footage of the full plain; hundreds of thousands (Euronews/AP, Radio Prague International, ČTK); likely the largest since 1989. Ended peacefully about 16:45. PM Babiš says the government still wants to scrap the fees. Prior: 25 Oct Old Town Square, thousands. 2 Dec: nationwide warning (people pause, display posters) and public debate at Švandovo divadlo; no mass street. Government has not withdrawn the bill. Not a camp.">
+        <span class="chip still">Still on</span>
+        <strong>Czechia - Hands off public media</strong>
+        <span class="place">Prague · Letná Plain</span>
+        <span class="claim">Withdraw the licence-fee bill. Sun 15 Nov Letná: 350k-450k by organisers; hundreds of thousands (Euronews/AP, Radio Prague). Police gave no count. 2 Dec warning and debate held; no mass street. Last street remains 15 Nov. Not a camp.</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="band fulfilled" id="fulfilled">
+    <div class="band-head">
+      <h2>Fulfilled</h2>
+      <p>That claim met a change. The window stays. We do not award victory.</p>
+    </div>
+    <div class="grid">
+      <button type="button" class="card" data-slug="serbia" data-place="Novi Sad / Belgrade" data-claim="After the station collapse. 25 Oct election: Student List won 53.01% in the RIK count from all 8,392 polling stations after the 1 Nov repeat vote at 53 stations (Tanjug, RTK); majority of seats; Vučić conceded. Claim met. Window stays.">
+        <span class="chip done">Fulfilled</span>
+        <strong>Serbian student movement</strong>
+        <span class="place">Novi Sad / Belgrade</span>
+        <span class="claim">After the station collapse. 25 Oct election: Student List won 53.01% in the RIK count from all 8,392 polling stations after the 1 Nov repeat vote at 53 stations (Tanjug, RTK); majority of seats; Vučić conceded. Claim met. Window stays.</span>
+      </button>
+      <button type="button" class="card" data-slug="india-farmers" data-place="Delhi borders" data-claim="Three farm laws repealed.">
+        <span class="chip done">Fulfilled</span>
+        <strong>India farmers</strong>
+        <span class="place">Delhi borders</span>
+        <span class="claim">Three farm laws repealed.</span>
+      </button>
+      <button type="button" class="card" data-slug="kenya-finance" data-place="Nairobi" data-claim="2024 finance bill withdrawn.">
+        <span class="chip done">Fulfilled</span>
+        <strong>Kenya Finance Bill</strong>
+        <span class="place">Nairobi</span>
+        <span class="claim">2024 finance bill withdrawn.</span>
+      </button>
+      <button type="button" class="card" data-slug="bangladesh" data-place="Dhaka" data-claim="The uprising as a street stills.">
+        <span class="chip done">Fulfilled</span>
+        <strong>Bangladesh July Revolution</strong>
+        <span class="place">Dhaka</span>
+        <span class="claim">The uprising as a street stills.</span>
+      </button>
+      <button type="button" class="card" data-slug="nepal-genz" data-place="Kathmandu" data-claim="Ban off. Government out. New vote.">
+        <span class="chip done">Fulfilled</span>
+        <strong>Nepal Gen Z</strong>
+        <span class="place">Kathmandu</span>
+        <span class="claim">Ban off. Government out. New vote.</span>
+      </button>
+      <button type="button" class="card" data-slug="korea" data-place="Seoul" data-claim="Yoon removed. That campaign stills.">
+        <span class="chip done">Fulfilled</span>
+        <strong>South Korea anti-martial-law</strong>
+        <span class="place">Seoul</span>
+        <span class="claim">Yoon removed. That campaign stills.</span>
+      </button>
+      <button type="button" class="card" data-slug="bulgaria" data-place="Sofia" data-claim="Budget pulled. Government resigned.">
+        <span class="chip done">Fulfilled</span>
+        <strong>Bulgaria budget protests</strong>
+        <span class="place">Sofia</span>
+        <span class="claim">Budget pulled. Government resigned.</span>
+      </button>
+    </div>
+  </section>
+
+  <footer class="colophon">
+    <p>Record and Upload on every window. Memory layer: Internet Archive + Filecoin. Live playback on the hot store. The window shifts from LIVE to MEMORY. We do not award victory.</p>
+  </footer>
+
+  <div id="window" class="overlay hidden" role="dialog" aria-modal="true"></div>
+  <script src="app.js"></script>
+  <script src="front.js"></script>
+</body>
+</html>
