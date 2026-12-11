@@ -1,1 +1,91 @@
-$(cat /tmp/index.html)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Movementizer - Earth radar</title>
+  <meta name="description" content="The Earth radar for movements. One window each. Real video. Then memory." />
+  <meta name="theme-color" content="#0a0e16" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  <meta name="apple-mobile-web-app-title" content="Movementizer" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/icons/icon-192.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="front.css" />
+</head>
+<body>
+  <a class="skip" href="#radar">Skip to movements</a>
+  <header class="mast">
+    <div class="row">
+      <p class="mark">Movementizer</p>
+      <div class="mast-tools">
+        <p class="status"><span class="dot" aria-hidden="true"></span> Radar live · checked every 4 hours</p>
+      </div>
+    </div>
+    <h1>Earth radar</h1>
+    <p class="law">The biggest movement radar on the planet: register every movement in its own window. Scale as last seen. We do not award victory. Only real video.</p>
+    <p class="howto">Tap a movement to open its window.</p>
+  </header>
+
+  <section class="radar" id="radar">
+    <div class="band-head">
+      <h2>Biggest pulses</h2>
+      <p>Ranked by last known scale. The square may be empty today. The ping stays. Bot checks the house and the street every 4 hours.</p>
+    </div>
+    <div class="scope">
+      <div class="dish" aria-hidden="true">
+        <span class="blip b1"></span>
+        <span class="blip b2"></span>
+        <span class="blip b3"></span>
+        <span class="blip b4"></span>
+      </div>
+      <ol class="pings">
+        <li><button type="button" class="card" data-slug="nokings" data-place="United States" data-claim="Last mass day 8 million. Alive between mass days."><span class="n">1</span><strong>No Kings</strong><span class="scale">~8 million peak</span></button></li>
+        <li><button type="button" class="card" data-slug="savesoil" data-place="Earth" data-claim="Living soil for the children."><span class="n">2</span><strong>Save Soil</strong><span class="scale">Earth</span></button></li>
+        <li><button type="button" class="card" data-slug="india-farmers" data-place="Delhi borders" data-claim="Three farm laws repealed."><span class="n">3</span><strong>India farmers</strong><span class="scale">Fulfilled · hundreds of thousands</span></button></li>
+        <li><button type="button" class="card" data-slug="france-schools" data-place="France · Paris / Marseille / Lyon / Nantes" data-claim="Schools, wages, cost of living. Last street Tue 1 Dec public-sector strike (4th unified stoppage, with high-school and university students): Interior 48,000 nationwide (Paris 6,000), turnout down sharply (Reuters, CNews); 1.2%-1.85% of public agents on strike at midday (AEF). Prior Sat 28 Nov Acte VII: Interior 44,500 (Paris 12,500) / CGT ~100,000. Prior Sat 21 Nov Acte VI: Interior 82,500 (Paris 21,500) / organisers 150,000. Prior Tue 17 Nov: Interior 146,000 / CGT 500,000+. Not a camp."><span class="n">4</span><strong>France school movement</strong><span class="scale">48k on 1 Dec (Interior)</span></button></li>
+        <li><button type="button" class="card" data-slug="italy-carovita" data-place="Italy · Milan / Rome / Naples / Turin" data-claim="Cost of living, wages, school funding, no rearmament. Fri 30 Oct general strike (USB union) with students: 255,870 across 50+ cities by the Interior Ministry's public-security count (La Stampa, AGI), with Rome and Bologna over 50,000 each (dpa); Milan about 30,000 on the closed Tangenziale Est (ANSA), 35,000 (Corriere). USB claims 1 to 1.5 million. Follows weeks of school occupations. Not a camp. Next street not fixed."><span class="n">5</span><strong>Italy cost-of-living strike</strong><span class="scale">200k+ on 30 Oct</span></button></li>
+        <li><button type="button" class="card" data-slug="maricarmen" data-place="Madrid" data-claim="Housing. No more evictions. Last street Wed 11 Nov general strike (CCOO, UGT, Sindicato de Inquilinas; 'Todas somos Maricarmen'): Madrid march Atocha to Plaza de España in heavy rain, 120,000 (Government Delegation), 60,000 (Policía Nacional), 400,000-600,000 (Sindicato de Inquilinas) (EFE, Europa Press, elEconomista); police split the march near Plaza de España, ended without speeches. Barcelona 55,000 (Guardia Urbana). First general strike since 2012. Prior 3 Nov ~03:00: police evict and dismantle the Sol camp (~300-334 people, 2 detained for resistance; El País, Gacetín, EPE); cleaning removes tents/lonas. Prior: 31 Oct majority commissions announce progressive dissolution / mudanza to barrios for 11 Nov general strike; some remained (homeless). Last detailed camp: hundreds of tents (fewer). March 8 Oct: 20,000. Movement continues in barrios. Window stays."><span class="n">6</span><strong>Ni una Maricarmen más</strong><span class="scale">120k on 11 Nov (Delegación)</span></button></li>
+        <li><button type="button" class="card" data-slug="flamingo" data-place="Albania / Tirana" data-claim="Land, coast, flamingos, corruption."><span class="n">7</span><strong>Flamingo Revolution</strong><span class="scale">100k - 200k peak</span></button></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band live" id="live">
+    <div class="band-head">
+      <h2>Live</h2>
+      <p>In the street now. About 1,000 or more, verified by a named counter, or a verified camp from a mass day.</p>
+    </div>
+    <div class="grid">
+    </div>
+  </section>
+
+  <section class="band still" id="still">
+    <div class="band-head">
+      <h2>Still on</h2>
+      <p>Started. Not finished. The square may be empty today.</p>
+    </div>
+    <div class="grid">
+      <button type="button" class="card" data-slug="madrid-education" data-place="Madrid · Atocha / Puerta del Sol" data-claim="Public schools. Smaller classes, fewer teaching hours, better pay, more staff. Indefinite teachers' strike from 14 Oct, now in week 9. Last counted street Tue 1 Dec, Puente de Vallecas to the Asamblea de Madrid: 2,000 (Government Delegation, via Europa Press and El País) / more than 7,000 (unions) (RTVE reports the organisers' 7,000; its reporter on air says more than 1,000 teachers). Prior Fri 27 Nov (week 7): 10,000 (Government Delegation) / 8,000 (Policía Nacional) / 70,000 (organisers) (RTVE). Prior Thu 5 Nov: 15,000 (Government Delegation) / 64,000 (organisers) (russpain). Previous mass Thu 22 Oct: 20,000 (Government Delegation, EFE). Strike continues, no end date; 3 Dec union elections were won by the striking unions and the education chief now says she will negotiate, but still refuses to sit with the strike committee. Wed 9 Dec (strike day 52): silent protest at Puerta del Sol, mouths taped with red tape, against the region's 'neutrality' instructions in schools: 500 (Government Delegation, via Europa Press). Last street Thu 10 Dec (strike day 53): striking teachers cut the Gran Vía between Callao and Mesoneros Romanos and turned it into a classroom: several hundred (EFE); about 200 (El País). Below the 1,000 Live floor, so the card stays Still on (10 Dec). Not a camp.">
+        <span class="chip still">Still on</span>
+        <strong>Madrid public-education strike</strong>
+        <span class="place">Madrid · Atocha / Puerta del Sol</span>
+        <span class="claim">Indefinite teachers' strike from 14 Oct, week 9. Last counted Tue 1 Dec march to the Asamblea: 2,000 (Government Delegation); more than 7,000 (unions, a claim). Fri 27 Nov: 10,000 (Government Delegation). Wed 9 Dec, Sol: 500 (Government Delegation). Thu 10 Dec (strike day 53), Gran Vía cut: several hundred (EFE). Strike continues. Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="flamingo" data-place="Albania / Tirana" data-claim="Land, coast, flamingos, corruption. Protests since late May; student-led street protests since mid-October demanding PM Edi Rama's resignation. Last counted street Sat 28 Nov, Independence Day, Skanderbeg Square: thousands (Reuters/AP via DW); clashes, 35 injured (Health Ministry). Sat 5 Dec: 189th (Albeu). Dec 7: 191st day (Albeu). Tue 8 Dec, Youth Day national protest (192nd day): marches from Student City and Skanderbeg Square to the PM's office; stones and Molotovs, police water cannon and tear gas; 20 detained (State Police) and 6 treated in hospital incl. 1 officer (Health Ministry), via Euronews Albania. Wed 9 Dec (193rd day): protesters back at the PM's office (VNA). Thu 10 Dec (194th day): protesters gathered at the PM's office demanding the government's resignation, as Parliament debated the protest violence (Balkanweb). No police, organiser or agency crowd figure for these days; no verified 1,000+ count since 28 Nov. Summer peak: 100,000 to 200,000 (international media). Not a camp.">
+        <span class="chip still">Still on</span>
+        <strong>Flamingo Revolution</strong>
+        <span class="place">Albania / Tirana</span>
+        <span class="claim">Rama-resignation protests in Tirana, day 194 on Thu 10 Dec: protesters at the PM's office as Parliament debated the protest violence (Balkanweb). Tue 8 Dec Youth Day national protest: clashes, 20 detained (State Police via Euronews Albania; no crowd count). Last counted Sat 28 Nov, Independence Day: thousands (Reuters/AP). No police or organiser figure. Summer peak 100k-200k. Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="georgia" data-place="Tbilisi" data-claim="Prisoners, laws, European course. 743 days as of Dec 10 (Caucasian Knot). Last counted street Sat 28 Nov, 2-year mark: three marches to Freedom Square, tens of thousands (AFP). Sat 5 Dec, 50th Saturday march: hundreds (JAMnews). No verified 1,000+ count since 28 Nov. Not a camp.">
+        <span class="chip still">Still on</span>
+        <strong>Georgia pro-Europe</strong>
+        <span class="place">Tbilisi</span>
+        <span class="claim">Prisoners, laws, European course. 743 days as of Dec 10 (Caucasian Knot). Last counted street Sat 28 Nov, 2-year mark: three marches to Freedom Square, tens of thousands (AFP). Sat 5 Dec, 50th Saturday march: hundreds (JAMnews). No verified 1,000+ count since 28 Nov. Not a camp.</span>
+      </button>
