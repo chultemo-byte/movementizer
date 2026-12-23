@@ -16,5 +16,6 @@ window.MOVEMENT_BANNERS = {
 "korea":{"id":"xtZnqz3djBg","title":"Protestors call for South Korean President Yoon Suk Yeol to step down after historic political chaos","channel":"CNN","views":404528,"checked":"6 Oct 2026","poster":"maxresdefault"},
 "bulgaria":{"id":"KknQSCM7Yzs","title":"Gen-Z led protests bring down Bulgaria’s government","channel":"Channel 4 News","views":168215,"checked":"6 Oct 2026","poster":"maxresdefault"},
 "georgia-dogs":{"id":"YKFOC9L6VW0","title":"“We won't abandon our friends”: thousands march in Tbilisi to defend stray dogs","channel":"JAMnews in English","checked":"22 Dec 2026","poster":"hqdefault"},
-"victoria-treaty":{"id":"PQseg4mOp78","title":"Thousands rally against government's plan to scrap historic First Nations treaty | 9 News Australia","channel":"9 News Australia","checked":"22 Dec 2026","poster":"maxresdefault"}
+"victoria-treaty":{"id":"PQseg4mOp78","title":"Thousands rally against government's plan to scrap historic First Nations treaty | 9 News Australia","channel":"9 News Australia","checked":"22 Dec 2026","poster":"maxresdefault"},
+"korea-chief-justice":{"id":"71NE5uE3b9I","title":"3개 대학 연합 시국대회…대법원장 탄핵 규탄 확산 / KBS 2026.12.22.","channel":"KBS News","checked":"23 Dec 2026","poster":"maxresdefault"}
 };
