@@ -60,7 +60,7 @@ function bannerHTML(slug) {
           <img src="${esc(poster)}" alt="" decoding="async" />
           <span class="play" aria-hidden="true"></span>
         </button>
-        <figcaption><b>${esc(b.channel)}</b> · ${esc(b.title)}<span class="credit">${Number(b.views).toLocaleString("en-US")} views as of ${esc(b.checked)} · <a href="https://www.youtube.com/watch?v=${esc(b.id)}" target="_blank" rel="noopener">YouTube</a></span></figcaption>
+        <figcaption><b>${esc(b.channel)}</b> · ${esc(b.title)}<span class="credit">${b.views != null ? Number(b.views).toLocaleString("en-US") + " views as of " : "Checked "}${esc(b.checked)} · <a href="https://www.youtube.com/watch?v=${esc(b.id)}" target="_blank" rel="noopener">YouTube</a></span></figcaption>
       </figure>`;
 }
 
