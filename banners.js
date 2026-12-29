@@ -20,5 +20,7 @@ window.MOVEMENT_BANNERS = {
 "korea-chief-justice":{"id":"71NE5uE3b9I","title":"3개 대학 연합 시국대회…대법원장 탄핵 규탄 확산 / KBS 2026.12.22.","channel":"KBS News","checked":"23 Dec 2026","poster":"maxresdefault"},
 "chile-mapocho":{"id":"_GGyBm8JIVU","title":"Manifestantes llegan al Ministerio del Medio Ambiente por contaminación del río Mapocho","channel":"24 Horas - TVN Chile","checked":"23 Dec 2026","poster":"maxresdefault"},
 "bengaluru-anganwadi":{"id":"LlcBHzHdoU4","title":"Anganwadi Workers Stage Protest At Bengaluru's Freedom Park | Demand ₹23,000 Minimum Salary","channel":"TV9 Kannada","checked":"24 Dec 2026","poster":"maxresdefault"},
-"bangladesh-hasina-return":{"id":"hgOjjR6_Yhc","title":"Bangladesh: Hasina plans return despite death sentence • FRANCE 24 English","channel":"FRANCE 24 English","checked":"26 Dec 2026","poster":"maxresdefault"}
+"bangladesh-hasina-return":{"id":"hgOjjR6_Yhc","title":"Bangladesh: Hasina plans return despite death sentence • FRANCE 24 English","channel":"FRANCE 24 English","checked":"26 Dec 2026","poster":"maxresdefault"},
+"nashik-farmers-tribal":{"id":"Uxv6BQoJlJ0","title":"Nashik Protest | नाशिकाच्या आदिवासी आयुक्तालयावर शेतकरी आदिवासींचा मोर्चा","channel":"TV9 Marathi","checked":"29 Dec 2026","poster":"hqdefault"},
+"prayagraj-tgt-pgt":{"id":"e4GknbVM_mM","title":"UP TGT-PGT परीक्षा नहीं होगी रद्द, Prayagraj में प्रदर्शनकारी छात्रों पर क्यों चली लाठी? UPESSC","channel":"Indian Express Hindi","checked":"29 Dec 2026","poster":"hqdefault"}
 };
