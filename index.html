@@ -1,1 +1,259 @@
-PLACEHOLDER_FOR_FULL_CONTENT
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Movementizer - Earth radar</title>
+  <meta name="description" content="The Earth radar for movements. One window each. Real video. Then memory." />
+  <meta name="theme-color" content="#0a0e16" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  <meta name="apple-mobile-web-app-title" content="Movementizer" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/icons/icon-192.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="front.css" />
+</head>
+<body>
+  <a class="skip" href="#radar">Skip to movements</a>
+  <header class="mast">
+    <div class="row">
+      <p class="mark">Movementizer</p>
+      <div class="mast-tools">
+        <p class="status"><span class="dot" aria-hidden="true"></span> Radar live · checked every 4 hours</p>
+      </div>
+    </div>
+    <h1>Earth radar</h1>
+    <p class="law">The biggest movement radar on the planet: register every movement in its own window. Scale as last seen. We do not award victory. Only real video.</p>
+    <p class="howto">Tap a movement to open its window.</p>
+  </header>
+
+  <section class="radar" id="radar">
+    <div class="band-head">
+      <h2>Biggest pulses</h2>
+      <p>Ranked by last known scale. The square may be empty today. The ping stays. Bot checks the house and the street every 4 hours.</p>
+    </div>
+    <div class="scope">
+      <div class="dish" aria-hidden="true">
+        <span class="blip b1"></span>
+        <span class="blip b2"></span>
+        <span class="blip b3"></span>
+        <span class="blip b4"></span>
+      </div>
+      <ol class="pings">
+        <li><button type="button" class="card" data-slug="nokings" data-place="United States" data-claim="Last mass day 8 million. Alive between mass days."><span class="n">1</span><strong>No Kings</strong><span class="scale">~8 million peak</span></button></li>
+        <li><button type="button" class="card" data-slug="savesoil" data-place="Earth" data-claim="Living soil for the children."><span class="n">2</span><strong>Save Soil</strong><span class="scale">Earth</span></button></li>
+        <li><button type="button" class="card" data-slug="india-farmers" data-place="Delhi borders" data-claim="Three farm laws repealed."><span class="n">3</span><strong>India farmers</strong><span class="scale">Fulfilled · hundreds of thousands</span></button></li>
+        <li><button type="button" class="card" data-slug="france-schools" data-place="France · Paris / Marseille / Lyon / Nantes" data-claim="Schools, wages, cost of living. Last street Sat 19 Dec cost-of-living mobilisation (Yellow Vests, high-school and university students, some unions; 70,000 police deployed): Interior evening count 73,000 nationwide (Paris 5,500: 2,500 at authorised Cours de Vincennes + 3,000 in wildcat marches), 662 arrests nationwide (Interior Minister Laurent Nuñez via France 24, Reuters, Libération, Euronews). Early provisional 3,600 at 14:00 CET (Paris 600). Union étudiante ~100,000 (a claim). Prior Tue 1 Dec public-sector strike (4th unified stoppage, with high-school and university students): Interior 48,000 nationwide (Paris 6,000), turnout down sharply (Reuters, CNews); 1.2%-1.85% of public agents on strike at midday (AEF). Prior Sat 28 Nov Acte VII: Interior 44,500 (Paris 12,500) / CGT ~100,000. Prior Sat 21 Nov Acte VI: Interior 82,500 (Paris 21,500) / organisers 150,000. Prior Tue 17 Nov: Interior 146,000 / CGT 500,000+. Not a camp."><span class="n">4</span><strong>France school movement</strong><span class="scale">73k on 19 Dec · 48k on 1 Dec (Interior)</span></button></li>
+        <li><button type="button" class="card" data-slug="italy-carovita" data-place="Italy · Milan / Rome / Naples / Turin" data-claim="Cost of living, wages, school funding, no rearmament. Fri 30 Oct general strike (USB union) with students: 255,870 across 50+ cities by the Interior Ministry's public-security count (La Stampa, AGI), with Rome and Bologna over 50,000 each (dpa); Milan about 30,000 on the closed Tangenziale Est (ANSA), 35,000 (Corriere). USB claims 1 to 1.5 million. Follows weeks of school occupations. Not a camp. Next street not fixed."><span class="n">5</span><strong>Italy cost-of-living strike</strong><span class="scale">200k+ on 30 Oct</span></button></li>
+        <li><button type="button" class="card" data-slug="maricarmen" data-place="Madrid" data-claim="Housing. No more evictions. Last street Wed 11 Nov general strike (CCOO, UGT, Sindicato de Inquilinas; 'Todas somos Maricarmen'): Madrid march Atocha to Plaza de España in heavy rain, 120,000 (Government Delegation), 60,000 (Policía Nacional), 400,000-600,000 (Sindicato de Inquilinas) (EFE, Europa Press, elEconomista); police split the march near Plaza de España, ended without speeches. Barcelona 55,000 (Guardia Urbana). First general strike since 2012. Prior 3 Nov ~03:00: police evict and dismantle the Sol camp (~300-334 people, 2 detained for resistance; El País, Gacetín, EPE); cleaning removes tents/lonas. Prior: 31 Oct majority commissions announce progressive dissolution / mudanza to barrios for 11 Nov general strike; some remained (homeless). Last detailed camp: hundreds of tents (fewer). March 8 Oct: 20,000. Movement continues in barrios. Window stays."><span class="n">6</span><strong>Ni una Maricarmen más</strong><span class="scale">120k on 11 Nov (Delegación)</span></button></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band live" id="live">
+    <div class="band-head">
+      <h2>Live</h2>
+      <p>In the street now. About 1,000 or more, verified by a named counter, or a verified camp from a mass day.</p>
+    </div>
+    <div class="grid">
+      <button type="button" class="card" data-slug="nashik-farmers-tribal" data-place="India · Maharashtra (Malegaon / Nashik)" data-claim="Immediate drought relief, implementation of the Forest Rights Act and resolution of pending land-rights and tribal welfare demands for farmers and tribal communities. Loksangharsh Morcha, led by Pratibha Shinde, cites 10 main demands and a written assurance after an October protest in Jalgaon that it says remains unimplemented (Sakal). Tue 29 Dec: a vehicle march from Malegaon reached the Tribal Development Commissioner&#39;s Office in Nashik at about 6:30 p.m. IST; thousands of farmers and tribal community members from Nashik, Jalgaon, Dhule and Nandurbar took part (UNI; IANS reported thousands); Sakal reported a convoy of 180 vehicles. No police count reported. Tribal Development Commissioner Leena Banso spoke with protesters; no concrete decision by 9:30 p.m. Protesters declined her request to postpone the march and camped outside the commissioner&#39;s office overnight; they plan to set off toward Mumbai on the morning of Wed 30 Dec (Sakal). Protesters said they would not call off the protest until they received a written government decision (UNI on X; participants&#39; statement). An overnight camp began 29 Dec. Wed 30 Dec: the march did not leave for Mumbai; thousands of tribal women and men from Jalgaon, Dhule, Nandurbar and Buldhana held a day-long sit-in outside the Tribal Development Commissionerate in Nashik while a delegation (Shinde plus one representative per taluka) went to Mumbai to meet the Chief Minister; no outcome had reached protesters by late evening (Loksatta, 30 Dec). No police count reported. Claim not met.">
+        <span class="chip live">Live</span>
+        <strong>Maharashtra farmers and tribal rights march</strong>
+        <span class="place">India · Maharashtra (Malegaon / Nashik)</span>
+        <span class="claim">Drought relief and implementation of the Forest Rights Act. Tue 29 Dec: Loksangharsh Morcha vehicle march from Malegaon to the Tribal Development Commissioner&#39;s Office in Nashik, thousands of farmers and tribal community members (UNI, IANS; no police count reported). Wed 30 Dec: thousands held a day-long sit-in outside the Nashik commissionerate as a delegation met the Chief Minister in Mumbai; no outcome by late evening (Loksatta). Claim not met.</span>
+      </button>
+      <button type="button" class="card" data-slug="prayagraj-tgt-pgt" data-place="India · Prayagraj (Elanganj, UPESSC office)" data-claim="Cancel and reconduct Uttar Pradesh TGT and PGT teacher-recruitment examinations; candidates allege questions were AI-generated and outside the syllabus, which the Uttar Pradesh Education Service Selection Commission (UPESSC) denies (The Hindu, India Today). Protest outside UPESSC office in Elanganj, Prayagraj, since Fri 25 Dec (Dainik Bhaskar). Early Tue 29 Dec: police cleared the round-the-clock sit-in and detained protesters; Police Commissioner Mohit Agarwal said the site was not designated for protest and no permission had been obtained (UNI, ANI). Later Tue 29 Dec: around 10 a.m. more than 3,000 students gathered (Dainik Bhaskar); by evening a Dainik Bhaskar report said about 5,000 candidates had gathered on the fifth day between Chhota Baghada underpass and the overbridge. Indian Express reported hundreds. Candidates alleged police used batons (The Hindu). UPESSC chairman Dr Prashant Kumar refused to cancel the exams; objections deadline extended to 5 Jan and a three-member committee to examine objections (India Today). Claim not met.">
+        <span class="chip live">Live</span>
+        <strong>Prayagraj teacher-exam protesters</strong>
+        <span class="place">India · Prayagraj (Elanganj, UPESSC office)</span>
+        <span class="claim">Cancel and reconduct UP TGT-PGT teacher exams over alleged AI-generated questions; the commission denies the allegation (India Today). Protest since 25 Dec. Tue 29 Dec, fifth day: about 5,000 candidates outside UPESSC in Elanganj (Dainik Bhaskar); Indian Express reported hundreds. Police cleared the overnight sit-in early that morning (ANI). Commission refuses to cancel the exams (India Today).</span>
+      </button>
+      <button type="button" class="card" data-slug="korea-chief-justice" data-place="South Korea · Seoul (Gwanghwamun / Seoul Station / Sinchon / Yeouido) / Daegu" data-claim="Condemn the National Assembly's impeachment of Supreme Court Chief Justice Jo Hee-de (passed 10 Dec; suspended pending Constitutional Court review). Mon 28 Dec night: Kyungpook National University student general assembly on its Sangyeok campus field in Daegu drew 5,589 students, peaking at 5,746 (student council count via Financial News / News1); its condemnation resolution passed 4,844 of 4,856 votes early 29 Dec. Daegu Univ., Kangwon Natl. Univ. Chuncheon, KoreaTech, Korea Natl. Univ. of Education, Gwangju Natl. Univ. of Education, Incheon Natl. Univ. and HUFS Global also passed resolutions overnight (Financial News); 26 universities had adopted resolutions by 28 Dec (Yonhap News TV). Tue 29 Dec (2 p.m. KST): Keimyung Univ. held its student general assembly in Daegu, with an 11 km march to Daegu&#39;s 2·28 Memorial Park planned afterwards (Chosun Ilbo); the assembly in the Seongseo campus gymnasium reached quorum and adopted the condemnation resolution (Yonhap, Maeil Shinmun). In the vote at about 8:56 p.m. KST, 2,227 of 2,238 participating students voted in favour (News1, Chosun Biz); afterwards the student council cancelled the planned street march, and reopened the assembly at 11 p.m. to revote on a second motion (News1). From 29 Dec into the early hours of 30 Dec, more than 10 universities adopted condemnation resolutions, including Chungbuk Natl. Univ. (2,166 of 2,220 attendees in favour, ~1:07 a.m. 30 Dec), Hongik Univ. (1,435 attendees), Ulsan Univ. (1,505 participants) and Inha Univ. (6,335 of 6,618 in favour, combining on-site and written votes) (Chosun Biz). Early Wed 30 Dec: Gachon Univ. assembly at its Global Campus in Seongnam adopted the condemnation resolution, 2,227 of 2,290 voting students in favour (97.2%; Yonhap, News1); Hanyang Univ. ERICA campus in Ansan also adopted it, with 97.1% of 1,801 participants in favour (Yonhap). Wed 30&#8211;Thu 31 Dec: Gyeongsang Natl. Univ. student assembly in Jinju, called 3 p.m. on the Gajwa campus field, reached quorum after midnight; 4,737 present at the 2:32 a.m. vote (peak 5,040), 4,684 in favour (98.88%), the largest quorum so far (student council via BreakNews, Korea Daily). Wed 30 Dec: Changwon Natl. Univ. assembly, 990 gathered, 929 of 965 in favour (BreakNews). Wed 30 Dec: further student assemblies scheduled at Daegu Natl. Univ. of Education, Daegu Catholic Univ. and Dongguk Univ. WISE campus (News1). By 7:41 a.m. 29 Dec, 51 condemnation resolutions were listed on the &#39;national university student assembly map&#39; (campus votes counted separately; Naeil); at Kangwon Natl. Univ. Chuncheon, 1,606 of 1,664 attending students voted in favour (Naeil). Sun 27 Dec (1 p.m. KST): Youth School Uniform March outside National Assembly Station Exit 2 in Yeouido — 2,100 students attended by organisers&#39; claim (JoongAng Ilbo; MK reports ~2,100 on-site estimate at 2 p.m.; 1,000 notified to police; ~200 police / 3 riot units deployed, ChosunBiz; no police crowd count). By Sun 27 Dec, 22 universities had adopted resolutions opposing impeachment, adding Dongguk Univ. and DGIST overnight (Yonhap, 10:42 KST). Sat 26 Dec: separate conservative rally near Gwanghwamun Square drew ~10,000 by police estimate (Yonhap, 18:27 KST); Seoul Station group reported expected 2,000 (no police count). Pro-impeachment counter-rallies drew 70 and at least 800 near Anguk Station by police estimate (Yonhap). Prior Wed 23 Dec Sinchon march to Yeouido: 8,500+ by organisers (Korea Times, SBS, Yonhap; no police count); AP/CNA reported thousands. Not a camp.">
+        <span class="chip live">Live</span>
+        <strong>South Korea Chief Justice impeachment protests</strong>
+        <span class="place">South Korea · Seoul (Gwanghwamun / Seoul Station / Sinchon / Yeouido) / Daegu</span>
+        <span class="claim">Condemn Chief Justice Jo Hee-de's impeachment (passed 10 Dec). Mon 28 Dec night Kyungpook Natl. Univ. student assembly in Daegu: 5,589 students (peak 5,746; student council count via Financial News); 51 student-assembly resolutions listed by 7:41 a.m. 29 Dec (Naeil, citing a national assembly map); Kangwon Natl. Univ. Chuncheon: 1,664 attended (Naeil). Tue 29 Dec: Keimyung Univ. assembly in Daegu adopted the resolution, 2,227 of 2,238 voting students in favour; planned street march to 2·28 Park cancelled by the student council (News1). 29 Dec to early 30 Dec: more than 10 universities adopted resolutions, incl. Chungbuk Natl. Univ. (2,220 attendees) (Chosun Biz). Early Wed 30 Dec: Gachon Univ. in Seongnam adopted the resolution, 2,227 of 2,290 voting students in favour; Hanyang Univ. ERICA in Ansan, 97.1% of 1,801 participants in favour (Yonhap). Wed 30&#8211;Thu 31 Dec: Gyeongsang Natl. Univ. student assembly in Jinju, called 3 p.m. on the Gajwa campus field, reached quorum after midnight; 4,737 present at the 2:32 a.m. vote (peak 5,040), 4,684 in favour (98.88%), the largest quorum so far (student council via BreakNews, Korea Daily). Wed 30 Dec: Changwon Natl. Univ. assembly, 990 gathered, 929 of 965 in favour (BreakNews). Wed 30 Dec: more student assemblies scheduled, including at Daegu Natl. Univ. of Education (News1). Sun 27 Dec Youth School Uniform March in Yeouido: 2,100 (org. claim, JoongAng Ilbo; MK on-site est. ~2,100; 1,000 notified to police; no police count). Sat 26 Dec Gwanghwamun rally: ~10,000 (police est., Yonhap); Anguk counter-rallies 70 & 800+ (police est., Yonhap). Prior Wed 23 Dec Sinchon march: 8,500+ (org. claim, Korea Times/SBS/Yonhap). Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="bangladesh-hasina-return" data-place="Bangladesh · Faridpur (Bhanga) / Gopalganj / Narail (Kalna) / Madaripur / Jessore" data-claim="Support former PM Sheikh Hasina's planned return from exile in India (Awami League announced Mon 28 Dec via Benapole crossing in Jessore; she faces a death sentence for crimes against humanity and authorities vow arrest on arrival, BBC/AFP). Separate from the fulfilled July 2024 uprising. Ongoing clashes since Nov 2026 have killed at least 26 people per police and rights groups (Al Jazeera/AFP, 26 Dec), incl. 7 killed and 61 injured in Gopalganj and Madaripur on 19 Dec (AP/Prothom Alo). Sat 26 Dec (48-hr Sat-Sun lockdown): senior police officer Mohammed Raihan Gafur estimated 10,000-15,000 Awami League supporters at Bhanga crossing in Faridpur (AFP/Dawn; ANI >10,000), cutting highways to 21 southern districts. Bhanga gunfire killed 22-year-old Samiul Sheikh and wounded 3 others (4 shot per Faridpur hospital docs, dpa/bdnews24/TBS News; 26-death total not yet updated for Sat night); 4 BGB injured and 3 BGB patrol vehicles burned (BGB statement, dpa/TBS News); unrest reported in 6+ districts (bdnews24). Sun 27 Dec: 12-member ICT-BD prosecutor delegation led by Chief Prosecutor visited Benapole to prepare arrest proceedings if Hasina crosses Mon 28 Dec (ANI). Sun 27 Dec ~6 pm: Detective Branch Sub-Inspector Babla Das shot dead and at least 5 injured when attackers fired and threw crude bombs at a police patrol in Jashore (Dhaka Tribune via India Today); in Chattogram SI Ariful Islam shot in the leg and vehicles set on fire (India Today). Hasina urged supporters to "march for Benapole" (Awami League X post, India Today). Hasina vowed to return; High Commission dismissed it; BNP/NCP rallied and prison vans deployed at Benapole (Al Jazeera/AFP). Mon 28 Dec ~8 am: at least 2 killed in shooting near Kalna Bridge (Narail–Gopalganj) as an Awami League procession marched toward it; 8 injured taken to Kashiani health complex, 2 declared dead (Kashiani police OC Mir Sazedur Rahman via The Daily Star / bdnews24); shooters not yet identified; Awami League claims BGB fired live rounds and 'hundreds' wounded (party claim, unverified, ThePrint/ANI). Prothom Alo later reported 3 killed (Shafiq Sheikh, Anik Mahmud, Rajib Sheikh) and at least 50 injured, most with gunshot wounds, in clashes at Kalna Bridge (Kashiani, Gopalganj) and Lohagara (Narail) between 7:30 and 7:45 am; Gopalganj Medical College Hospital had received 25 people with gunshot wounds by 10 am (emergency physician via Prothom Alo). Hasina reached Petrapole (Indian side) at 11:06 am IST, her first public appearance since 2024 (Reuters), and demanded the Awami League ban be lifted. She was denied entry at 11:45 am IST; the Benapole-side gates stayed shut, blocked by two containers, and BGB did not respond. She left Petrapole at 1:40 pm IST, saying she will announce a new date within 48 hours and try again next month (Indian Express, 28 Dec). Dhaka Tribune (29 Dec): at least 17 killed and more than 100 injured across Bangladesh on Mon 28 Dec in clashes, gunfire, blockades and arson in Dhaka and at least 15 districts, incl. 8 killed and 50+ hurt near Kalna Bridge (Narail-Gopalganj) and 2 killed in Chittagong; the dead include Awami League and BNP activists. Mon 28 Dec night: NCP-led anti-Hasina crowds used bulldozers to demolish part of the Awami League&#39;s central office on Bangabandhu Avenue, Gulistan, Dhaka, after a gathering of several hundred NCP activists (The Statesman, News18); Detective Branch arrested ex-cricket captain and former Awami League MP Mashrafe Bin Mortaza and his father in Mirpur (Daily Star, Dhaka Tribune; Reuters 29 Dec, toll 17). Tue 29 Dec: during a 48-hour shutdown called by the Awami League, its activists blocked the Dhaka-Khulna and Dhaka-Barishal highways and other roads in Gopalganj and Madaripur with tree trunks and, in some places, fires; no crowd count reported (The Business Standard). Wed 30 Dec: Bangladesh launched a nationwide joint security operation by the army, police, Border Guard Bangladesh, Special Response Battalion and intelligence agencies, effective immediately, after Monday&#39;s violence; Reuters put Monday&#39;s toll at at least 17 killed and nearly 200 injured, with nearly 30 killed this month in clashes involving Hasina supporters, security forces and rival groups (Reuters, 30 Dec). Not a camp.">
+        <span class="chip live">Live</span>
+        <strong>Bangladesh Hasina return protests</strong>
+        <span class="place">Bangladesh · Faridpur (Bhanga) / Gopalganj / Narail (Kalna) / Madaripur / Jessore</span>
+        <span class="claim">Support ousted PM Sheikh Hasina's planned return (via Benapole; death sentence pending). Separate from fulfilled July 2024 uprising. At least 26 killed since Nov (police/rights groups). Sat 26 Dec Bhanga: 10,000–15,000 (police est.). Mon 28 Dec: Hasina came to Petrapole (Indian side), her first public appearance since 2024 (Reuters), and was denied entry; the Benapole gates stayed shut and she left, saying a new date comes within 48 hours (Indian Express). Mon 28 Dec nationwide clashes: at least 17 killed, 100+ injured, 8 of them near Kalna Bridge (Dhaka Tribune). Mon 28 Dec night: NCP-led crowds bulldozed the Awami League&#39;s Dhaka HQ in Gulistan (News18, The Statesman); ex-cricket captain and AL ex-MP Mashrafe Mortaza arrested by Dhaka DB (Daily Star, Reuters). Tue 29 Dec: Awami League activists blockaded highways and roads in Gopalganj and Madaripur during a 48-hour shutdown called by the party; no crowd count reported (The Business Standard). Wed 30 Dec: nationwide army-police-BGB security operation launched; Monday toll at least 17 killed, nearly 200 injured (Reuters). Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="chile-mapocho" data-place="Chile · Santiago (Plaza Baquedano / Las Condes / La Moneda)" data-claim="Close Anglo American's Los Bronces copper mine, repair damage from toxic heavy-metal spills into the San Francisco and Mapocho rivers (acidic discharges turned the river green on 19 Dec), and hold the government accountable. Sun 27 Dec authorised march from Plaza Baquedano west along Avenida Santa María to Puente Patronato: about 4,000 people by Carabineros' count (Meganoticias, BioBioChile, Emol, Puranoticia, 24horas); mostly without incidents, a small group controlled by Carabineros at Alameda / Paseo Ahumada (Tele13 Radio). Mon 28 Dec (6:30 p.m.) unauthorised national &#39;Marcha Nacional por el Agua y los Ríos&#39; at Plaza Baquedano: thousands of protesters by AFP journalists at the scene (AFP); hundreds in Santiago and other cities per El País Chile (&#39;centenares&#39;, El Clarín); Carabineros blocked the march and dispersed it with water cannon and tear gas, three Metro stations closed temporarily, and the Municipality of Santiago announced a legal complaint over a burned security booth at the Mercado Central and graffiti on the Fuente Alemana (El País Chile). Tue 29 Dec balance by Public Security Minister Martín Arrau: 29 detained (3 foreigners), 25 Carabineros injured, a public transport bus burned (Emol, CNN Chile). Tue 29 Dec: prosecutors were investigating the serious injury of a 31-year-old woman, struck in the neck by a suspected pellet near Cerro Santa Lucía during the Mon 28 Dec march and treated in intensive care; her family accused Carabineros, which said it had referred itself to prosecutors (El País Chile, 24horas). Wed 30 Dec: new protest outside Anglo American&#39;s offices at Titanium La Portada, Las Condes, about a hundred people (La Tercera, from footage); Avenida Vitacura closed between Tajamar and Presidente Riesco while Carabineros&#39; public-order unit guarded the building (BioBioChile, La Tercera). Sat 26 Dec rally outside Palacio de La Moneda after the SMA extended the Los Bronces halt to 15 Jan (La Tercera; no count). Wed 23 Dec protest outside Anglo American's offices at Titanium La Portada, Las Condes: Public Security Minister Martín Arrau confirmed ~600 demonstrators and 11 detained (BioBioChile / Canal 9); dispersed by water cannon and tear gas; cacerolazos across Santiago at 9 p.m. (La Tercera, El País Chile). Mon 21 Dec: ~600 (Carabineros via La Tercera), 9 detained. Anglo American CEO Duncan Wanblad testified as a suspect on 23 Dec (Reuters, BioBioChile). Back to Live on a verified 1,000+ count. Not a camp.">
+        <span class="chip live">Live</span>
+        <strong>Chile Mapocho / Anglo American protests</strong>
+        <span class="place">Chile · Santiago (Plaza Baquedano / Las Condes / La Moneda)</span>
+        <span class="claim">Close Los Bronces mine and clean up toxic spills into the Mapocho River. Sun 27 Dec authorised march, Plaza Baquedano to Puente Patronato: ~4,000 by Carabineros' count (Meganoticias, BioBioChile, Emol); mostly peaceful. Mon 28 Dec unauthorised national water march: thousands (AFP at the scene; hundreds per El País Chile), dispersed by water cannon and tear gas; 29 detained, 25 Carabineros injured, a bus burned (Minister Arrau via Emol); prosecutors are investigating the serious neck injury of a 31-year-old woman from a suspected pellet near Cerro Santa Lucía (El País Chile). Sat 26 Dec rally at La Moneda as Los Bronces halt extended to 15 Jan (La Tercera). Wed 23 Dec: ~600 (Minister Arrau), 11 detained. Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="madrid-education" data-place="Madrid · Cibeles / Atocha / Plaza de España" data-claim="Indefinite teachers&#39; strike from 14 Oct (75 days of strike by 28 Dec, Telemadrid). Back to Live: Mon 28 Dec (Día de los Inocentes) teachers and families held a protest &#39;cabalgata&#39; for public schools from Plaza de Cibeles to Plaza de España, up to 5,000 people per the Government Delegation (EFE; ABC &#39;miles&#39;; El País, Europa Press); Christmas carols and a San Silvestre run also planned (20minutos). Prior mass street Sun 13 Dec: 30,000 (Government Delegation); Tue 15 Dec: 2,500 (Gov. Delegation). Fri 18 Dec march: hundreds (Europa Press via Público). Mon 21 Dec: mock evaluation at Sol (Europa Press). Tue 22 Dec: ~100+ at Barajas T4 (El Mundo). Wed 23 Dec: Mesa Sectorial met without strike talks (Europa Press). No negotiation yet. Not a camp.">
+        <span class="chip live">Live</span>
+        <strong>Madrid public-education strike</strong>
+        <span class="place">Madrid · Cibeles / Atocha / Plaza de España</span>
+        <span class="claim">Indefinite teachersIndefinite teachers&#39; strike from 14 Oct (75 days by 28 Dec).#39; strike from 14 Oct (79 days by 31 Dec). Mon 28 Dec protest &#39;cabalgata&#39; for public schools, Cibeles to Plaza de España: up to 5,000 (Government Delegation via EFE). Prior: Sun 13 Dec 30,000; Tue 15 Dec 2,500 (Gov. Delegation). Wed 23 Dec Mesa Sectorial met without strike talks (Europa Press). No negotiation yet. Not a camp.</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="band still" id="still">
+    <div class="band-head">
+      <h2>Still on</h2>
+      <p>Started. Not finished. The square may be empty today.</p>
+    </div>
+    <div class="grid">
+      <button type="button" class="card" data-slug="georgia-dogs" data-place="Georgia · Tbilisi / Kutaisi / Batumi / Zugdidi" data-claim="Repeal Dec 10 amendments to Georgia's Law on Domestic Animals easing euthanasia of stray dogs, restricting community oversight and penalising obstruction of municipal animal control; independent investigation and reform with public participation. Weeks of protests outside Parliament. Sun 20 Dec solidarity march ('Now it's our turn to be loyal'): tens of thousands across Georgia (OC Media); thousands marched in Tbilisi from Concert Hall/Philharmonia to Parliament, closing Rustaveli Avenue (Civil Georgia, SOVA News). Rallies also in Kutaisi, Batumi, Zugdidi, Senaki, Tskhaltubo, Telavi and Akhaltsikhe (Georgia Today, Dec 24). Tbilisi Mayor Kakha Kaladze acknowledged a huge turnout (Georgia Today). Next nationwide demonstration announced for Sun 27 Dec (OC Media). Back to Still on 28 Dec: Sun 27 Dec march held (Georgia Today) but no verified count since 20 Dec. Not a camp.">
+        <span class="chip still">Still on</span>
+        <strong>Georgia stray-animal law protests</strong>
+        <span class="place">Georgia · Tbilisi / Kutaisi / Batumi / Zugdidi</span>
+        <span class="claim">Repeal Dec 10 amendments easing euthanasia of stray dogs. Sun 27 Dec second march held in Tbilisi from Philharmonic to Parliament (Georgia Today); prior Sun 20 Dec: tens of thousands across Georgia (OC Media); thousands in Tbilisi closed Rustaveli Ave. Rallies in other cities. Back to Still on 28 Dec: Sun 27 Dec march held (Georgia Today) but no verified count since 20 Dec. Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="victoria-treaty" data-place="Australia · Melbourne / Geelong" data-claim="Oppose Premier Jess Wilson's pledge to repeal Victoria's Treaty with First Peoples (repeal legislation due early 2027). Mon 21 Dec rally outside Parliament House on Spring Street, Melbourne: police estimated around 17,500 (ABC News); SBS News and The Age reported tens of thousands. Preceded by 12 Dec Geelong City Hall rally and yarning circle (Geelong Independent) and Melbourne anniversary gathering (ABC News). Repeal bill not yet introduced. Back to Still on 28 Dec: no street day or fresh verified count since Mon 21 Dec. Not a camp.">
+        <span class="chip still">Still on</span>
+        <strong>Victoria Treaty protests</strong>
+        <span class="place">Australia · Melbourne / Geelong</span>
+        <span class="claim">Oppose Premier Jess Wilson's plan to repeal Victoria's Treaty (bill due early 2027). Mon 21 Dec rally at Parliament House, Melbourne: police estimated ~17,500 (ABC News). Preceded by 12 Dec Geelong rally (Geelong Independent). Back to Still on 28 Dec: no street day or fresh verified count since Mon 21 Dec. Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="bengaluru-anganwadi" data-place="India · Bengaluru (Freedom Park)" data-claim="Raise monthly honorarium for Karnataka Anganwadi workers to ₹23,000 (from ₹12,500) and helpers to ₹12,000 (from ₹7,500) (The Hindu, Deccan Herald, Nation Press). Continuous day-and-night sit-in at Freedom Park from Wed 16 Dec to Sat 26 Dec (11 days). Thousands reported at Freedom Park (The Hindu, Bangalore Mirror, 24 Dec; Deccan Herald, 25 Dec); no police crowd count reported. Participating worker Lakshmi (30) died early Wed 23 Dec (Mysuru, New Indian Express; Deccan Herald, 25 Dec). Sat 26 Dec night: after talks with CM D.K. Shivakumar's Principal Adviser G.C. Chandrasekhar, the union called off the 11-day sit-in pending the upcoming State Budget (The Hindu, Deccan Herald, ~22:50 IST). Sources differ on the assurance format: The Hindu reports union president B. Prema said the union received a written assurance that demands will be taken up in the Budget; Deccan Herald reports she said the government declined a written assurance and instead recorded the CM's assurance on video (saying about 90% of demands were met, the remaining 10% depends on the Budget, and warning workers will return if not fulfilled). Government announced ₹5 lakh compensation for Lakshmi's family (cheque Monday) and said it would review protest notices and unpaid wages for the 11 days (Deccan Herald). No ₹23,000/₹12,000 order enacted yet — moved from Live to Still on pending the State Budget. Not a camp.">
+        <span class="chip still">Still on</span>
+        <strong>Karnataka Anganwadi workers sit-in</strong>
+        <span class="place">India · Bengaluru (Freedom Park)</span>
+        <span class="claim">Honorarium hike to ₹23,000 (workers) and ₹12,000 (helpers). Sit-in withdrawn Sat 26 Dec night after 11 days (since 16 Dec), pending the upcoming State Budget (The Hindu, Deccan Herald, 26 Dec). Sources differ on format: written assurance cited by The Hindu; CM's video-recorded assurance cited by Deccan Herald (union president B. Prema warned workers will return if not fulfilled). ₹5 lakh announced for deceased worker Lakshmi; protest notices and 11-day pay to be reviewed. No hike order passed yet — moved to Still on. Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="france-schools" data-place="France · Paris / Marseille / Lyon / Nantes" data-claim="Schools, wages, cost of living. Last street Sat 19 Dec cost-of-living mobilisation (Yellow Vests, high-school and university students, some unions; 70,000 police deployed): Interior evening count 73,000 nationwide (Paris 5,500: 2,500 at authorised Cours de Vincennes + 3,000 in wildcat marches), 662 arrests nationwide (Interior Minister Laurent Nuñez via France 24, Reuters, Libération, Euronews). Early provisional 3,600 at 14:00 CET (Paris 600). Union étudiante ~100,000 (a claim). Prior Tue 1 Dec public-sector strike (4th unified stoppage, with high-school and university students): Interior 48,000 nationwide (Paris 6,000), turnout down sharply (Reuters, CNews); 1.2%-1.85% of public agents on strike at midday (AEF). Prior Sat 28 Nov Acte VII: Interior 44,500 (Paris 12,500) / CGT ~100,000. Prior Sat 21 Nov Acte VI: Interior 82,500 (Paris 21,500) / organisers 150,000. Prior Tue 17 Nov: Interior 146,000 / CGT 500,000+. Not a camp.">
+        <span class="chip still">Still on</span>
+        <strong>France school movement</strong>
+        <span class="place">France · Paris / Marseille / Lyon / Nantes</span>
+        <span class="claim">Sat 19 Dec cost-of-living mobilisation (70k police): Interior evening 73,000 nationwide (Paris 5,500), 662 arrests nationwide (Interior Minister Nuñez via France 24). Early 3,600 at 14:00. Prior 1 Dec: 48k Interior. Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="peru-reinfo" data-place="Peru · Juliaca / Cusco / Lima" data-claim="Keep Reinfo open past 31 Dec. Last counted Fri 11 Dec Juliaca: >2,000 (Diario Correo). Fri 18 Dec: President Keiko Fujimori promulgated Ley MAPE (Law N.° 32757), closing Reinfo on 31 Dec 2026 (El Comercio, El Peruano). Wed 23 Dec: Constitutional Tribunal unanimously voided Law 32537, removing the Reinfo extension and criminal-prosecution exemptions (El Comercio, La República). Claim not met. All 21 road blockades lifted; not currently mass in street. Not a camp.">
+        <span class="chip still">Still on</span>
+        <strong>Peru small-scale miners' Reinfo strike</strong>
+        <span class="place">Peru · Juliaca / Cusco / Lima</span>
+        <span class="claim">Keep Reinfo open past 31 Dec. Last counted Fri 11 Dec Juliaca: >2,000 (Diario Correo). Fri 18 Dec: President Keiko Fujimori promulgated Ley MAPE (Law N.° 32757), closing Reinfo on 31 Dec 2026 (El Comercio, El Peruano). Wed 23 Dec: Constitutional Tribunal unanimously voided Law 32537, removing the Reinfo extension and criminal-prosecution exemptions (El Comercio, La República). Claim not met. All 21 road blockades lifted; not currently mass in street. Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="flamingo" data-place="Albania / Tirana" data-claim="Land, coast, flamingos, corruption. Protests since late May; student-led street protests since mid-October demanding PM Edi Rama's resignation. Last counted street Sat 28 Nov, Independence Day, Skanderbeg Square: thousands (Reuters/AP via DW); clashes, 35 injured (Health Ministry). Wed 16 Dec (day 200, BIRN): five demands read at Skanderbeg Square; organisers notified daily protests 17:00-20:30 through 31 Dec (Albanian Daily News). Sat 19 Dec (day 203, Exit.al): national protest from Skanderbeg Square, clashes near Socialist Party HQ (Molotovs, police tear gas/water cannon), two arrested (ALB Connection). Sun 20 Dec (day 204, Koha Jonë) and Mon 21 Dec (day 205, CNA): continued outside PM's office in heavy rain. Tue 22 Dec (day 206, Alfa Press): marched from PM's office to Tirana First Instance Court demanding release of Dec 19 detainees; Wed 23 Dec (day 207, Vox News Albania): after standing outside PM's office, marched through Tirana demanding Rama's resignation; vowed not to withdraw over the holidays and preparing for the 31 Dec rally; Rama accused protests of hindering EU accession (ATA); Thu 24 Dec (day 208, CNA): gathered outside PM's office on Christmas Eve demanding PM Edi Rama's resignation; Fri 25 Dec (day 209, CNA): gathered outside PM's office on Christmas Day demanding PM Edi Rama's resignation and stating they will be in the square on New Year's Eve; Sat 26 Dec (day 210, CNA): after gathering in Skënderbej Square, protesters marched near the Bank of Albania building, blocking vehicle traffic. No verified 1,000+ count since 28 Nov. Summer peak: 100,000 to 200,000 (international media). Not a camp.">
+        <span class="chip still">Still on</span>
+        <strong>Flamingo Revolution</strong>
+        <span class="place">Albania / Tirana</span>
+        <span class="claim">Rama-resignation protests in Tirana, day 212 on Mon 28 Dec (CNA): marched from Skënderbej Square near the Bank of Albania, blocking traffic. Prior Fri 25 Dec (day 209, CNA): gathered outside PM's office on Christmas Day, vowing to return on New Year's Eve. Prior Thu 24 Dec (day 208, CNA): Christmas Eve gathering outside PM's office. Prior Wed 23 Dec (day 207, Vox News Albania): marched through Tirana, preparing for 31 Dec rally. Prior Tue 22 Dec (day 206, Alfa Press): marched to Tirana court seeking release of Dec 19 detainees. Prior Sat 19 Dec (day 203, Exit.al): national protest and clashes near Socialist Party HQ. Daily protests notified through 31 Dec. No verified 1,000+ count since 28 Nov. Summer peak 100k-200k. Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="georgia" data-place="Tbilisi" data-claim="Prisoners, laws, European course. Continuous daily outside Parliament since 28 Nov 2024. 761 days as of Dec 28; 762 days as of Tue 29 Dec; 763 days as of Wed 30 Dec, when activists gathered outside Parliament calling for a change of power in the coming year (Caucasian Knot). Prior Dec 25 (day 758): demanded Kaladze resignation and Afghan Sadigov release. Last counted street Sat 28 Nov, 2-year mark: three marches to Freedom Square, tens of thousands (AFP). Sat 19 Dec Saturday march: hundreds (JAMnews). No verified 1,000+ count for the continuous daily since 28 Nov. Not a camp.">
+        <span class="chip still">Still on</span>
+        <strong>Georgia pro-Europe</strong>
+        <span class="place">Tbilisi</span>
+        <span class="claim">Prisoners, laws, European course. 763 days as of Dec 30 (Caucasian Knot); continuous daily outside Parliament. Prior Dec 25 (day 758): demanded Kaladze resignation and Afghan Sadigov release. Last counted street Sat 28 Nov, 2-year mark: tens of thousands (AFP). No verified 1,000+ for continuous daily since then. Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="delhi-citu" data-place="Delhi · Ramlila Maidan / R.S. Flyover" data-claim="Repeal of the four labour codes, ₹42,000 minimum wage, restoration of MGNREGA, recognition of scheme workers. Started Tue 1 Dec 2026; planned 1–3 Dec. Last street Tue 1 Dec, CITU 'Sansad Chalo' (March to Parliament), Ramlila Maidan to R.S. Flyover: around one lakh (The Hindu); thousands assembled at Ramlila Maidan (PTI). Sources disagree. CITU estimated around 1 lakh could assemble over 1–3 Dec (PTI). After a sit-in at the flyover, protesters returned to Ramlila Maidan (The Hindu). No police count published. Wed 2 Dec: CITU called off the three-day agitation on day 2 after Union ministers assured structured talks with trade unions before the Budget Session; no written agreement; CITU says withdrawal is not an end to the struggle (ETV Bharat). Demands not met. Off the street.">
+        <span class="chip still">Still on</span>
+        <strong>India - CITU "Sansad Chalo" (March to Parliament)</strong>
+        <span class="place">Delhi · Ramlila Maidan / R.S. Flyover</span>
+        <span class="claim">Repeal of the four labour codes, ₹42,000 minimum wage. Tue 1 Dec march, Ramlila Maidan to R.S. Flyover: around one lakh (The Hindu); thousands assembled (PTI). Sources disagree. Wed 2 Dec: agitation called off after ministers promised talks; demands not met (ETV Bharat).</span>
+      </button>
+      <button type="button" class="card" data-slug="maricarmen" data-place="Madrid · Puerta del Sol" data-claim="Housing. No more evictions. Last street Wed 11 Nov general strike (CCOO, UGT, Sindicato de Inquilinas; 'Todas somos Maricarmen'): Madrid march Atocha to Plaza de España in heavy rain, 120,000 (Government Delegation), 60,000 (Policía Nacional), 400,000-600,000 (Sindicato de Inquilinas) (EFE, Europa Press, elEconomista); police split the march near Plaza de España, ended without speeches. Barcelona 55,000 (Guardia Urbana). First general strike since 2012. Prior 3 Nov ~03:00: police evict and dismantle the Sol camp (~300-334 people, 2 detained for resistance; El País, Gacetín, EPE); cleaning removes tents/lonas. Prior: 31 Oct majority commissions announce progressive dissolution / mudanza to barrios for 11 Nov general strike; some remained (homeless). Last detailed camp: hundreds of tents (fewer). March 8 Oct: 20,000. Movement continues in barrios. Window stays.">
+        <span class="chip still">Still on</span>
+        <strong>Ni una Maricarmen más</strong>
+        <span class="place">Madrid · Puerta del Sol</span>
+        <span class="claim">Housing. No more evictions. Last street Wed 11 Nov general strike (CCOO, UGT, Sindicato de Inquilinas; 'Todas somos Maricarmen'): Madrid march Atocha to Plaza de España in heavy rain, 120,000 (Government Delegation), 60,000 (Policía Nacional), 400,000-600,000 (Sindicato de Inquilinas) (EFE, Europa Press, elEconomista); police split the march near Plaza de España, ended without speeches. Barcelona 55,000 (Guardia Urbana). First general strike since 2012. Prior 3 Nov ~03:00: police evict and dismantle the Sol camp (~300-334 people, 2 detained for resistance; El País, Gacetín, EPE); cleaning removes tents/lonas. Prior: 31 Oct majority commissions announce progressive dissolution / mudanza to barrios for 11 Nov general strike; some remained (homeless). Last detailed camp: hundreds of tents (fewer). March 8 Oct: 20,000. Movement continues in barrios. Window stays.</span>
+      </button>
+      <button type="button" class="card" data-slug="italy-carovita" data-place="Italy · Milan / Rome / Naples / Turin" data-claim="Cost of living, wages, school funding, no rearmament. Fri 30 Oct general strike (USB union) with students: 255,870 across 50+ cities by the Interior Ministry's public-security count (La Stampa, AGI), with Rome and Bologna over 50,000 each (dpa); Milan about 30,000 on the closed Tangenziale Est (ANSA), 35,000 (Corriere). USB claims 1 to 1.5 million. Follows weeks of school occupations. Not a camp. Next street not fixed.">
+        <span class="chip still">Still on</span>
+        <strong>Italy cost-of-living strike</strong>
+        <span class="place">Italy · Milan / Rome / Naples / Turin</span>
+        <span class="claim">Cost of living, wages, school funding, no rearmament. Fri 30 Oct general strike (USB union) with students: 255,870 across 50+ cities by the Interior Ministry's public-security count (La Stampa, AGI), with Rome and Bologna over 50,000 each (dpa); Milan about 30,000 on the closed Tangenziale Est (ANSA), 35,000 (Corriere). USB claims 1 to 1.5 million. Follows weeks of school occupations. Not a camp. Next street not fixed.</span>
+      </button>
+      <button type="button" class="card" data-slug="nokings" data-place="United States" data-claim="Last mass day 8 million. Alive between mass days.">
+        <span class="chip still">Still on</span>
+        <strong>No Kings</strong>
+        <span class="place">United States</span>
+        <span class="claim">Last mass day 8 million. Alive between mass days.</span>
+      </button>
+      <button type="button" class="card" data-slug="savesoil" data-place="Earth" data-claim="Living soil for the children.">
+        <span class="chip still">Still on</span>
+        <strong>Save Soil</strong>
+        <span class="place">Earth</span>
+        <span class="claim">Living soil for the children.</span>
+      </button>
+      <button type="button" class="card" data-slug="venezuela-machado" data-place="Caracas / Valencia / Maracay / San Cristóbal / Maracaibo" data-claim="Return and free elections. Last street Thu 22 Oct: first nationwide protest in nearly two years, thousands (Reuters). Not a camp.">
+        <span class="chip still">Still on</span>
+        <strong>Venezuela - Machado return</strong>
+        <span class="place">Caracas / Valencia / Maracay / San Cristóbal / Maracaibo</span>
+        <span class="claim">Return and free elections. Last street Thu 22 Oct: first nationwide protest in nearly two years, thousands (Reuters). Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="netherlands-redline" data-place="Amsterdam · Museumplein" data-claim="Stop arms sales, tighten trade with Israel. Sun 8 Nov: at least 200,000 by organisers (NL Times); tens of thousands (AP). Not a camp.">
+        <span class="chip still">Still on</span>
+        <strong>Netherlands - Red Line</strong>
+        <span class="place">Amsterdam · Museumplein</span>
+        <span class="claim">Stop arms sales, tighten trade with Israel. Sun 8 Nov: at least 200,000 by organisers (NL Times); tens of thousands (AP). Not a camp.</span>
+      </button>
+      <button type="button" class="card" data-slug="czechia-media" data-place="Prague · Letná Plain" data-claim="Withdraw the licence-fee bill. Sun 15 Nov Letná: 350k-450k by organisers; hundreds of thousands (Euronews/AP, Radio Prague). Police gave no count. 2 Dec warning and debate held; no mass street. Last street remains 15 Nov. Not a camp.">
+        <span class="chip still">Still on</span>
+        <strong>Czechia - Hands off public media</strong>
+        <span class="place">Prague · Letná Plain</span>
+        <span class="claim">Withdraw the licence-fee bill. Sun 15 Nov Letná: 350k-450k by organisers; hundreds of thousands (Euronews/AP, Radio Prague). Police gave no count. 2 Dec warning and debate held; no mass street. Last street remains 15 Nov. Not a camp.</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="band done" id="done">
+    <div class="band-head">
+      <h2>Fulfilled</h2>
+      <p>That claim met a change. The window stays. We do not award victory.</p>
+    </div>
+    <div class="grid">
+      <button type="button" class="card" data-slug="serbia-students" data-place="Novi Sad / Belgrade" data-claim="After the station collapse. 25 Oct election: Student List won 53.01% in the RIK count from all 8,392 polling stations after the 1 Nov repeat vote at 53 stations (Tanjug, RTK); majority of seats; Vučić conceded. Claim met. Window stays.">
+        <span class="chip done">Fulfilled</span>
+        <strong>Serbian student movement</strong>
+        <span class="place">Novi Sad / Belgrade</span>
+        <span class="claim">After the station collapse. 25 Oct election: Student List won 53.01% in the RIK count from all 8,392 polling stations after the 1 Nov repeat vote at 53 stations (Tanjug, RTK); majority of seats; Vučić conceded. Claim met. Window stays.</span>
+      </button>
+      <button type="button" class="card" data-slug="india-farmers" data-place="Delhi borders" data-claim="Three farm laws repealed.">
+        <span class="chip done">Fulfilled</span>
+        <strong>India farmers</strong>
+        <span class="place">Delhi borders</span>
+        <span class="claim">Three farm laws repealed.</span>
+      </button>
+      <button type="button" class="card" data-slug="kenya-finance" data-place="Nairobi" data-claim="2024 finance bill withdrawn.">
+        <span class="chip done">Fulfilled</span>
+        <strong>Kenya Finance Bill</strong>
+        <span class="place">Nairobi</span>
+        <span class="claim">2024 finance bill withdrawn.</span>
+      </button>
+      <button type="button" class="card" data-slug="bangladesh" data-place="Dhaka" data-claim="The uprising as a street stills.">
+        <span class="chip done">Fulfilled</span>
+        <strong>Bangladesh July Revolution</strong>
+        <span class="place">Dhaka</span>
+        <span class="claim">The uprising as a street stills.</span>
+      </button>
+      <button type="button" class="card" data-slug="nepal-genz" data-place="Kathmandu" data-claim="Ban off. Government out. New vote.">
+        <span class="chip done">Fulfilled</span>
+        <strong>Nepal Gen Z</strong>
+        <span class="place">Kathmandu</span>
+        <span class="claim">Ban off. Government out. New vote.</span>
+      </button>
+      <button type="button" class="card" data-slug="korea" data-place="Seoul" data-claim="Yoon removed. That campaign stills.">
+        <span class="chip done">Fulfilled</span>
+        <strong>South Korea anti-martial-law</strong>
+        <span class="place">Seoul</span>
+        <span class="claim">Yoon removed. That campaign stills.</span>
+      </button>
+      <button type="button" class="card" data-slug="bulgaria" data-place="Sofia" data-claim="Budget pulled. Government resigned.">
+        <span class="chip done">Fulfilled</span>
+        <strong>Bulgaria budget protests</strong>
+        <span class="place">Sofia</span>
+        <span class="claim">Budget pulled. Government resigned.</span>
+      </button>
+    </div>
+  </section>
+
+  <footer class="colophon">
+    <p>Record and Upload on every window. Memory layer: Internet Archive + Filecoin. Live playback on the hot store. The window shifts from LIVE to MEMORY. We do not award victory.</p>
+  </footer>
+  <div id="window" class="overlay hidden" role="dialog" aria-modal="true"></div>
+  <script src="app.js"></script>
+</body>
+</html>
